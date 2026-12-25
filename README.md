@@ -1,6 +1,6 @@
 # LeaseLink for Android
 
-Download the latest test APK (version 1.0.1) [here](https://raw.githubusercontent.com/makarichic1-crypto/LeaseLink-Android-download/main/LeaseLink-keyboard-fix.apk?version=1.0.1).
+Download the latest test APK (version 1.0.2) [here](https://raw.githubusercontent.com/makarichic1-crypto/LeaseLink-Android-download/main/LeaseLink-keyboard-fix.apk?version=1.0.2).
 
 ## Install on Android
 
