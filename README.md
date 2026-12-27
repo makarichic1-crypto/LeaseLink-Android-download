@@ -2,6 +2,10 @@
 
 Download the latest test APK (version 1.0.3) [here](https://raw.githubusercontent.com/makarichic1-crypto/LeaseLink-Android-download/main/LeaseLink-keyboard-fix.apk?version=1.0.3).
 
+Scan or [download the QR code](https://raw.githubusercontent.com/makarichic1-crypto/LeaseLink-Android-download/main/LeaseLink-v1.0.3-QR.png) to get the APK:
+
+![QR code for the LeaseLink v1.0.3 APK](https://raw.githubusercontent.com/makarichic1-crypto/LeaseLink-Android-download/main/LeaseLink-v1.0.3-QR.png)
+
 ## Install on Android
 
 1. Download the APK to your phone.
